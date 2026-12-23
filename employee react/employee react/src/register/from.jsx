@@ -11,15 +11,14 @@ function Register({  }) {
         contact: "",
         gender: "Male"
     });
-
-    function handleChange(e) {
+      function handleChange(e) {
         setFormData({
             formData,
             [e.target.name]: e.target.value
         });
     }
 
-    function handleSubmit(e) {
+       function handleSubmit(e) {
         e.preventDefault();
 
         if (formData.password !== formData.repassword) {

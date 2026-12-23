@@ -84,7 +84,7 @@ function Employee() {
             </div>
 
             <div className="main"> 
-                
+
                 <h3>TOTAL DEPARTMENT</h3>
 
                 <div className="employee-boxes">
